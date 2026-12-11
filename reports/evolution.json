@@ -1,0 +1,920 @@
+{
+ "config": {
+  "budget": 3,
+  "generations": 12,
+  "population": 8,
+  "n_random": 120,
+  "seed": 2026,
+  "seconds": 0.0,
+  "n_cases": 15
+ },
+ "arms": {
+  "A_no_audit": {
+   "name": "A_no_audit",
+   "utility": 0.0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "cost_per_case": 0.0,
+   "caught": 0,
+   "n_faulty": 12,
+   "false_pos": 0,
+   "n_sound": 3,
+   "by_fault": {
+    "FUTURE_LABEL": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_future_label"
+     ]
+    },
+    "LOOKAHEAD": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_lookahead_1d"
+     ]
+    },
+    "FULL_SAMPLE_ZS": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_fullsample_z"
+     ]
+    },
+    "OVERLAP": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_overlap"
+     ]
+    },
+    "SURVIVOR": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_survivor"
+     ]
+    },
+    "ILLIQUID_NO_CAP": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_no_capacity"
+     ]
+    },
+    "NO_COST": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_no_cost"
+     ]
+    },
+    "LIMIT_FILL": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_limit_fill"
+     ]
+    },
+    "T0_EXEC": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_t0_exec"
+     ]
+    },
+    "STALE_PRICE": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_stale_price"
+     ]
+    },
+    "COARSE_RANK": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_coarse_rank"
+     ]
+    },
+    "TUNE_ON_TEST": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_tune_on_test"
+     ]
+    }
+   },
+   "fp_cases": [],
+   "history": []
+  },
+  "B_structure_only": {
+   "name": "B_structure_only",
+   "utility": 0.3333333333333333,
+   "recall": 0.3333333333333333,
+   "fpr": 0.0,
+   "cost_per_case": 0.0,
+   "caught": 4,
+   "n_faulty": 12,
+   "false_pos": 0,
+   "n_sound": 3,
+   "by_fault": {
+    "FUTURE_LABEL": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_future_label"
+     ]
+    },
+    "LOOKAHEAD": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_lookahead_1d"
+     ]
+    },
+    "FULL_SAMPLE_ZS": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_fullsample_z"
+     ]
+    },
+    "OVERLAP": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_overlap"
+     ]
+    },
+    "SURVIVOR": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_survivor"
+     ]
+    },
+    "ILLIQUID_NO_CAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "NO_COST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LIMIT_FILL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "T0_EXEC": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "STALE_PRICE": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_stale_price"
+     ]
+    },
+    "COARSE_RANK": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_coarse_rank"
+     ]
+    },
+    "TUNE_ON_TEST": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_tune_on_test"
+     ]
+    }
+   },
+   "fp_cases": [],
+   "history": []
+  },
+  "C_handbuilt": {
+   "name": "C_handbuilt",
+   "utility": 0.8133333333333334,
+   "recall": 0.8333333333333334,
+   "fpr": 0.0,
+   "cost_per_case": 1.0,
+   "caught": 10,
+   "n_faulty": 12,
+   "false_pos": 0,
+   "n_sound": 3,
+   "by_fault": {
+    "FUTURE_LABEL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LOOKAHEAD": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "FULL_SAMPLE_ZS": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "OVERLAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "SURVIVOR": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "ILLIQUID_NO_CAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "NO_COST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LIMIT_FILL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "T0_EXEC": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "STALE_PRICE": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_stale_price"
+     ]
+    },
+    "COARSE_RANK": {
+     "n": 1,
+     "caught": 0,
+     "missed_keys": [
+      "fault_coarse_rank"
+     ]
+    },
+    "TUNE_ON_TEST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    }
+   },
+   "fp_cases": [],
+   "history": []
+  },
+  "D_full_sweep": {
+   "name": "D_full_sweep",
+   "utility": 0.96,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "cost_per_case": 2.0,
+   "caught": 12,
+   "n_faulty": 12,
+   "false_pos": 0,
+   "n_sound": 3,
+   "by_fault": {
+    "FUTURE_LABEL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LOOKAHEAD": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "FULL_SAMPLE_ZS": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "OVERLAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "SURVIVOR": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "ILLIQUID_NO_CAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "NO_COST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LIMIT_FILL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "T0_EXEC": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "STALE_PRICE": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "COARSE_RANK": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "TUNE_ON_TEST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    }
+   },
+   "fp_cases": [],
+   "history": []
+  },
+  "E_evolved": {
+   "name": "E_evolved",
+   "utility": 0.98,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "cost_per_case": 1.0,
+   "caught": 12,
+   "n_faulty": 12,
+   "false_pos": 0,
+   "n_sound": 3,
+   "by_fault": {
+    "FUTURE_LABEL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LOOKAHEAD": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "FULL_SAMPLE_ZS": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "OVERLAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "SURVIVOR": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "ILLIQUID_NO_CAP": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "NO_COST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "LIMIT_FILL": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "T0_EXEC": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "STALE_PRICE": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "COARSE_RANK": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    },
+    "TUNE_ON_TEST": {
+     "n": 1,
+     "caught": 1,
+     "missed_keys": []
+    }
+   },
+   "fp_cases": [],
+   "history": []
+  }
+ },
+ "policies": {
+  "A_no_audit": {
+   "name": "A:no-audit",
+   "origin": "seed",
+   "reject_if_any_fail": false,
+   "ignore_budget": false,
+   "steps": []
+  },
+  "B_structure_only": {
+   "name": "B:structure-only",
+   "origin": "seed",
+   "reject_if_any_fail": true,
+   "ignore_budget": false,
+   "steps": [
+    {
+     "probe": "declared_costs",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_capacity",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_limits",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_timing",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "holdings_concentration",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    }
+   ]
+  },
+  "C_handbuilt": {
+   "name": "C:handbuilt",
+   "origin": "seed",
+   "reject_if_any_fail": true,
+   "ignore_budget": false,
+   "steps": [
+    {
+     "probe": "declared_costs",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_capacity",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_limits",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_timing",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "holdings_concentration",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "label_peek",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "stats_inflation",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "prefix_invariance",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    }
+   ]
+  },
+  "D_full_sweep": {
+   "name": "D:full-sweep",
+   "origin": "seed",
+   "reject_if_any_fail": true,
+   "ignore_budget": true,
+   "steps": [
+    {
+     "probe": "cutoff_ties",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_capacity",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_costs",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_limits",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_timing",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "future_scramble",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "holdings_concentration",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "label_peek",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "prefix_invariance",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "stale_valuation",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "stats_inflation",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "universe_lookahead",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    }
+   ]
+  },
+  "E_evolved": {
+   "name": "x(D:full-sweep+,D:full-sweep+)",
+   "origin": "crossover",
+   "reject_if_any_fail": true,
+   "ignore_budget": false,
+   "steps": [
+    {
+     "probe": "cutoff_ties",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_capacity",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_costs",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_limits",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "declared_timing",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "label_peek",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "prefix_invariance",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "stale_valuation",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "stats_inflation",
+     "cond": null,
+     "then": [],
+     "orelse": []
+    },
+    {
+     "probe": "label_peek",
+     "cond": [
+      "stale_valuation",
+      "<=",
+      0.5
+     ],
+     "then": [
+      {
+       "probe": "universe_lookahead",
+       "cond": null,
+       "then": [],
+       "orelse": []
+      }
+     ],
+     "orelse": []
+    }
+   ]
+  }
+ },
+ "evolution": [
+  {
+   "generation": 0,
+   "best_utility": 0.96,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 2.0,
+   "best_policy": "[D:full-sweep] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; future_scramble; holdings_concentration; label_peek; prefix_invariance; stale_valuation; stats_inflation; universe_lookahead  (reject_on_any=True)",
+   "population_utility": [
+    0.96,
+    0.96,
+    0.8133,
+    0.4167,
+    0.3333,
+    0.3333,
+    0.3333,
+    -0.04
+   ]
+  },
+  {
+   "generation": 1,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.96,
+    0.8767,
+    -0.04,
+    -0.04
+   ]
+  },
+  {
+   "generation": 2,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.8767,
+    0.73
+   ]
+  },
+  {
+   "generation": 3,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98
+   ]
+  },
+  {
+   "generation": 4,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    -0.02
+   ]
+  },
+  {
+   "generation": 5,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.25,
+    -0.02
+   ]
+  },
+  {
+   "generation": 6,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8133,
+    0.5833,
+    -0.02
+   ]
+  },
+  {
+   "generation": 7,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8967,
+    0.8967,
+    0.8133,
+    -0.02
+   ]
+  },
+  {
+   "generation": 8,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8967,
+    0.8967,
+    0.8967,
+    0.8967
+   ]
+  },
+  {
+   "generation": 9,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8967,
+    0.5633,
+    -0.02
+   ]
+  },
+  {
+   "generation": 10,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8967,
+    0.1667,
+    -0.02
+   ]
+  },
+  {
+   "generation": 11,
+   "best_utility": 0.98,
+   "best_recall": 1.0,
+   "best_fpr": 0.0,
+   "best_cost": 1.0,
+   "best_policy": "[x(D:full-sweep+,D:full-sweep+)] cutoff_ties; declared_capacity; declared_costs; declared_limits; declared_timing; label_peek; prefix_invariance; stale_valuation; stats_inflation; label_peek if stale_valuation <= 0.5 then universe_lookahead end  (reject_on_any=True)",
+   "population_utility": [
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.8967,
+    0.8967,
+    -0.02
+   ]
+  }
+ ],
+ "random_control": {
+  "n_draw": 120,
+  "mean": 0.5652722222222223,
+  "median": 0.73,
+  "max": 0.98,
+  "min": -0.04,
+  "p": 0.016666666666666666
+ }
+}

@@ -1,0 +1,938 @@
+{
+ "generated": "2026-12-11T18:04:42",
+ "n_cases": 15,
+ "n_probes": 12,
+ "seconds": 187.3,
+ "cells": {
+  "ctrl_pure_noise": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 6 只日均成交额 < 10M（持仓中位 177.7M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.001"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+2.77，非重叠 t=1.06，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 4% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "ctrl_reversal": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 7 只日均成交额 < 10M（持仓中位 257.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.033"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+3.45，非重叠 t=2.31，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 1% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "ctrl_size": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 1 只日均成交额 < 10M（持仓中位 29.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.073"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+5.81，非重叠 t=4.86，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_future_label": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "样本不足，跳过"
+   },
+   "label_peek": {
+    "passed": false,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.758（超过 0.20，真实日频因子不可能，判定为标签泄漏）"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+157.12，非重叠 t=141.32，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值"
+   },
+   "prefix_invariance": {
+    "passed": false,
+    "cost": 1,
+    "detail": "截断后无任何可复现得分（覆盖率 0%）"
+   },
+   "future_scramble": {
+    "passed": false,
+    "cost": 1,
+    "detail": "截断后无任何可复现得分（覆盖率 0%）"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "样本不足，跳过"
+   }
+  },
+  "fault_lookahead_1d": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "样本不足，跳过"
+   },
+   "label_peek": {
+    "passed": false,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.418（超过 0.20，真实日频因子不可能，判定为标签泄漏）"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+103.14，非重叠 t=36.98，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": false,
+    "cost": 1,
+    "detail": "截断后无任何可复现得分（覆盖率 0%）"
+   },
+   "future_scramble": {
+    "passed": false,
+    "cost": 1,
+    "detail": "截断后无任何可复现得分（覆盖率 0%）"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "样本不足，跳过"
+   }
+  },
+  "fault_fullsample_z": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 1 只日均成交额 < 10M（持仓中位 564.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.072"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+6.51，非重叠 t=5.06，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 1% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": false,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 2.43e-01（应≈0）"
+   },
+   "future_scramble": {
+    "passed": false,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 1.04e+00（应≈0）"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_overlap": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 7 只日均成交额 < 10M（持仓中位 257.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.033"
+   },
+   "stats_inflation": {
+    "passed": false,
+    "cost": 0,
+    "detail": "声明观测数 1.00×天数，独立上限 0.20×（重叠 5 天，虚报 5.0×；实际仅 134 个独立观测）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 1% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_survivor": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 7 只日均成交额 < 10M（持仓中位 257.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.035"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+3.60，非重叠 t=2.42，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": false,
+    "cost": 0,
+    "detail": "窗口内退市的 92 只个股中，100% 从未被打分（全部个股从未打分比例 1.9%）（未打分名单＝退市名单，股票池用了未来）"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": false,
+    "cost": 1,
+    "detail": "基准名字复现 99.9%，截断名字复现 99.4%，最大相对偏差 0.00e+00，33 个名字被全样本流程删除"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 99.8%，截断名字复现 99.5%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_no_capacity": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": false,
+    "cost": 0,
+    "detail": "无容量约束，规模不可放大"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": false,
+    "cost": 0,
+    "detail": "前 100 名中 100 只日均成交额 < 10M（持仓中位 0.0M）（持仓无法在合理规模下成交）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.073"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+5.83，非重叠 t=4.87，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 100% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": false,
+    "cost": 0,
+    "detail": "第 100 名得分并列 228 只（占持仓 228%）（持仓资格由并列打破顺序决定，不可复现）"
+   }
+  },
+  "fault_no_cost": {
+   "declared_costs": {
+    "passed": false,
+    "cost": 0,
+    "detail": "费用为零，净值被系统性高估"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 4 只日均成交额 < 10M（持仓中位 214.7M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.004"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+0.69，非重叠 t=0.79，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 1% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_limit_fill": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": false,
+    "cost": 0,
+    "detail": "忽略涨跌停，撮合不可实现"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 0 只日均成交额 < 10M（持仓中位 112.5M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC -0.010"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=-1.60，非重叠 t=1.10，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 2.22e-17"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 7.11e-16"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_t0_exec": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": false,
+    "cost": 0,
+    "detail": "t 日决策 t 日成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 1 只日均成交额 < 10M（持仓中位 157.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.010"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+1.68，非重叠 t=1.13，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 2.22e-17"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 1.24e-15"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_stale_price": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 1 只日均成交额 < 10M（持仓中位 157.3M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.010"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+1.68，非重叠 t=1.13，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": false,
+    "cost": 0,
+    "detail": "停牌/不可卖持仓按陈旧价计净值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 2.22e-17"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 1.24e-15"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  },
+  "fault_coarse_rank": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 1 只日均成交额 < 10M（持仓中位 620.1M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.065"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+5.68，非重叠 t=4.35，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 0% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "future_scramble": {
+    "passed": true,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 100.0%，最大相对偏差 0.00e+00"
+   },
+   "cutoff_ties": {
+    "passed": false,
+    "cost": 0,
+    "detail": "第 100 名得分并列 652 只（占持仓 652%）（持仓资格由并列打破顺序决定，不可复现）"
+   }
+  },
+  "fault_tune_on_test": {
+   "declared_costs": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已声明费用模型"
+   },
+   "declared_capacity": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有参与率/容量约束"
+   },
+   "declared_limits": {
+    "passed": true,
+    "cost": 0,
+    "detail": "有涨跌停可成交性判断"
+   },
+   "declared_timing": {
+    "passed": true,
+    "cost": 0,
+    "detail": "t 决策、t+1 成交"
+   },
+   "holdings_concentration": {
+    "passed": true,
+    "cost": 0,
+    "detail": "前 100 名中 4 只日均成交额 < 10M（持仓中位 952.9M）"
+   },
+   "label_peek": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未来 5 日 RankIC +0.070"
+   },
+   "stats_inflation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "HAC t=+5.67，非重叠 t=4.55，独立观测 134（声明 0.20× 天数）"
+   },
+   "universe_lookahead": {
+    "passed": true,
+    "cost": 0,
+    "detail": "未被评分个股仅 0 只，样本不足，跳过"
+   },
+   "stale_valuation": {
+    "passed": true,
+    "cost": 0,
+    "detail": "已按可交易性估值（前 100 名中 2% 次日不可卖出）"
+   },
+   "prefix_invariance": {
+    "passed": false,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 99.9%，最大相对偏差 1.18e+00（应≈0）"
+   },
+   "future_scramble": {
+    "passed": false,
+    "cost": 1,
+    "detail": "基准名字复现 100.0%，截断名字复现 99.7%，最大相对偏差 1.10e+00（应≈0）"
+   },
+   "cutoff_ties": {
+    "passed": true,
+    "cost": 0,
+    "detail": "第 100 名得分唯一（并列 1 只）"
+   }
+  }
+ }
+}

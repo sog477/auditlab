@@ -1,0 +1,20 @@
+# data / large artefacts -- the panel is the course's, not ours to redistribute
+data/
+
+# Reports ARE committed.  They are ~530K total and they are the evidence that
+# every number in REPORT.md came from a real run rather than from typing.
+# Ignoring them would make the figures in REPORT.md render as broken links on
+# GitHub, which is the opposite of what this repository is arguing for.
+# (reports/*.json, reports/figures/*.png are tracked.)
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
